@@ -1,10 +1,5 @@
 # Desafio de Criptografia: Criando um Ransomware com Python
 
-Este projeto foi desenvolvido como parte de um desafio prático da **Core (Digital Innovation One)**, com o objetivo de demonstrar na prática como funciona o processo de criptografia e descriptografia de arquivos utilizando a linguagem Python, simulando o comportamento básico de um Ransomware (apenas para fins educativos).
-
-
-
-
 ## Estrutura do Projeto
 
 O repositório é composto pelos seguintes arquivos principais:
